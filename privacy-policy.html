@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hasana — Privacy Policy / سياسة الخصوصية</title>
+  <meta name="description" content="Privacy policy for the Hasana (حسنة) Islamic mobile app by IZI Techs." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #0e7c66;
+      --accent-soft: #e6f4f0;
+      --card: #f9fafb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --text: #e5e7eb;
+        --muted: #94a3b8;
+        --border: #1f2a44;
+        --accent: #4ade80;
+        --accent-soft: #0f2e25;
+        --card: #111c34;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 36px;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin-top: 20px;
+      margin-bottom: 6px;
+    }
+    p, li { font-size: 1rem; }
+    ul { padding-inline-start: 22px; }
+    li { margin-bottom: 6px; }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--card);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .lang-switch button {
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      padding: 6px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    section.lang { display: none; }
+    section.lang.active { display: block; }
+    section.lang[dir="rtl"] {
+      font-family: "Amiri", "Tajawal", "Cairo", -apple-system, sans-serif;
+    }
+    .callout {
+      background: var(--accent-soft);
+      border-inline-start: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    .table-wrap { overflow-x: auto; margin: 8px 0 16px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      text-align: start;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th { background: var(--card); font-weight: 600; }
+    code {
+      background: var(--card);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')" role="tab" aria-selected="true">English</button>
+        <button id="btn-ar" onclick="setLang('ar')" role="tab" aria-selected="false">العربية</button>
+      </div>
+      <h1 id="title-en">Hasana — Privacy Policy</h1>
+      <h1 id="title-ar" style="display:none">حسنة — سياسة الخصوصية</h1>
+      <p class="meta" id="meta-en">Effective date: 2 June 2026 · Last updated: 2 June 2026</p>
+      <p class="meta" id="meta-ar" style="display:none" dir="rtl">تاريخ السريان: ٢ يونيو ٢٠٢٦ · آخر تحديث: ٢ يونيو ٢٠٢٦</p>
+    </header>
+
+    <!-- ENGLISH ============================================================ -->
+    <section id="lang-en" class="lang active" lang="en">
+      <p>
+        This Privacy Policy explains how the <strong>Hasana (حسنة)</strong> mobile
+        application (the "App") handles information when you use it. The App is
+        published by <strong>IZI Techs</strong> ("we", "us", "our"). The App's
+        package identifier on Google Play is <code>com.izitechs.hasana</code>.
+      </p>
+
+      <div class="callout">
+        <strong>Short version:</strong> Hasana is designed to be private. We do
+        not sell your data, we do not show ads, we do not require an account,
+        and almost all of your activity (Athkar counts, prayer history, Wird
+        progress) stays on your device. The only information that leaves your
+        device is (a) optional crash diagnostics, (b) optional feedback you
+        choose to submit through the in-app Contact form, and (c) technical
+        diagnostic logs that help us fix bugs.
+      </div>
+
+      <h2>1. Information the App Handles</h2>
+      <p>The App handles the following categories of information:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>What &amp; why</th>
+              <th>Stays on your device?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Approximate &amp; precise location</strong></td>
+              <td>Used to calculate accurate prayer times, sunrise/sunset and
+                  the direction of the Qibla. Location is read on demand from
+                  the operating system; we do not run continuous background
+                  location tracking.</td>
+              <td>Yes. Location coordinates are processed locally and may be
+                  sent in a one-shot request to a public reverse-geocoding
+                  service to display your city name. The coordinates are not
+                  stored on our servers.</td>
+            </tr>
+            <tr>
+              <td><strong>Camera</strong></td>
+              <td>Used only when you open the AR Qibla view to draw the Qibla
+                  arrow over the live camera preview.</td>
+              <td>Yes. The camera feed is rendered on the screen only. It is
+                  never recorded, saved or transmitted.</td>
+            </tr>
+            <tr>
+              <td><strong>Device sensors</strong> (compass, accelerometer)</td>
+              <td>Used to determine which direction the phone is pointing for
+                  the Qibla compass.</td>
+              <td>Yes. Sensor readings never leave the device.</td>
+            </tr>
+            <tr>
+              <td><strong>Athkar / Wird / Tasbeeh activity</strong></td>
+              <td>Daily counts, targets, completed sessions, streaks and your
+                  selected daily Athkar sets.</td>
+              <td>Yes. Stored locally in an SQLite database
+                  (<code>althekr</code>, <code>user_stats</code>) and in
+                  <code>SharedPreferences</code>. Not synced to any server.</td>
+            </tr>
+            <tr>
+              <td><strong>App settings</strong></td>
+              <td>Language (Arabic / English), theme (light / dark), notification
+                  preferences, reminder times, location chosen for prayer
+                  calculations.</td>
+              <td>Yes. Stored locally via <code>SharedPreferences</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>Crash diagnostics</strong></td>
+              <td>If the App crashes, technical information about the crash
+                  (stack trace, device model, OS version, App version) is sent
+                  to <strong>Firebase Crashlytics</strong> (a Google service) so
+                  we can identify and fix the bug.</td>
+              <td>No — but it does not contain your name, email, location,
+                  Athkar counts or any personal content.</td>
+            </tr>
+            <tr>
+              <td><strong>Diagnostic logs</strong></td>
+              <td>Anonymous technical events (e.g. "notifications scheduled
+                  successfully", "permission denied") sent to our own logging
+                  endpoint at <code>dashboard.izitechs.com</code> so we can
+                  troubleshoot widespread issues.</td>
+              <td>No — but logs are limited to technical events and do not
+                  include personal content, location coordinates or your
+                  Athkar history.</td>
+            </tr>
+            <tr>
+              <td><strong>Feedback you submit</strong></td>
+              <td>If you use the in-app "Contact us" form, the message you
+                  type and an optional contact method you provide are sent to
+                  our team so we can reply.</td>
+              <td>No — only what you choose to type in the form. Submission
+                  is entirely optional.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. What the App Does NOT Do</h2>
+      <ul>
+        <li>We do <strong>not</strong> show advertisements of any kind.</li>
+        <li>We do <strong>not</strong> use third-party advertising or marketing analytics SDKs.</li>
+        <li>We do <strong>not</strong> require you to create an account or sign in.</li>
+        <li>We do <strong>not</strong> collect your name, email, phone number or contacts unless you voluntarily include them in a feedback message.</li>
+        <li>We do <strong>not</strong> access your microphone, SMS messages, call log, photos or stored files.</li>
+        <li>We do <strong>not</strong> sell, rent or trade any information to third parties.</li>
+        <li>We do <strong>not</strong> profile users or build advertising audiences.</li>
+      </ul>
+
+      <h2>3. Permissions the App Requests</h2>
+      <p>Android and iOS require certain runtime permissions for the features
+         described above. Here is what each one is used for:</p>
+      <ul>
+        <li><strong>Location (fine &amp; coarse)</strong> — accurate prayer times and Qibla direction.</li>
+        <li><strong>Camera</strong> — AR Qibla view only.</li>
+        <li><strong>Notifications / Post notifications</strong> — local reminders for prayer times, daily Athkar and Wird.</li>
+        <li><strong>Exact alarms (USE_EXACT_ALARM / SCHEDULE_EXACT_ALARM)</strong> — to fire prayer-time notifications at the exact computed moment.</li>
+        <li><strong>Foreground service</strong> — to keep prayer alarms reliable while the phone is idle.</li>
+        <li><strong>Display over other apps (SYSTEM_ALERT_WINDOW)</strong> — only used to show the optional floating Athkar bubble. You can disable this at any time.</li>
+        <li><strong>Boot completed / Wake lock / Vibrate</strong> — to restore scheduled prayer alarms after the device restarts and to deliver them.</li>
+        <li><strong>Ignore battery optimizations (optional)</strong> — we may ask you to disable battery optimization for the App so that prayer notifications are not killed by the OS. You are free to refuse.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <p>The App uses the following third-party services:</p>
+      <ul>
+        <li><strong>Google Firebase Crashlytics</strong> — receives anonymous crash reports.
+          See Google's privacy policy at
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+        <li><strong>OpenStreetMap Nominatim</strong> (reverse geocoding) — when
+          you tap "Use current location", your coordinates may be sent to a
+          public geocoding service to translate them into a city name. We do
+          not store the response on our servers.</li>
+        <li><strong>IZI Techs logging &amp; feedback endpoint</strong>
+          (<code>dashboard.izitechs.com</code>) — receives anonymous diagnostic
+          logs and any feedback you choose to submit. Operated by us.</li>
+      </ul>
+
+      <h2>5. Children</h2>
+      <p>The App is suitable for general audiences and does not knowingly
+         collect any personal information from children. We do not use the
+         App to build advertising profiles of any user, including children.</p>
+
+      <h2>6. Data Retention</h2>
+      <ul>
+        <li><strong>On your device</strong> — Athkar counts, settings and other
+            local data remain on your device until you clear the App's storage
+            or uninstall the App.</li>
+        <li><strong>Crash reports</strong> — retained by Firebase Crashlytics
+            according to Google's policy (typically up to 90 days for unsymbolicated
+            crashes and longer for aggregated metrics).</li>
+        <li><strong>Diagnostic logs</strong> — kept for up to 90 days then
+            deleted.</li>
+        <li><strong>Feedback submissions</strong> — kept until the conversation
+            is resolved, then deleted or anonymised within 12 months.</li>
+      </ul>
+
+      <h2>7. Your Rights</h2>
+      <p>You can at any time:</p>
+      <ul>
+        <li>Revoke any permission (location, camera, notifications, overlay)
+            from your device's system settings.</li>
+        <li>Clear all locally stored data by clearing the App's storage or
+            uninstalling the App.</li>
+        <li>Opt out of crash reporting and diagnostic logging by disabling it
+            from the in-app Settings screen (when this toggle is provided) or
+            by uninstalling the App.</li>
+        <li>Request that we delete any feedback you submitted by contacting
+            us at the email below.</li>
+      </ul>
+      <p>If you are in a jurisdiction that grants you specific rights over your
+         personal data (for example, the EU/UK GDPR or California CCPA), you
+         additionally have the right to access, correct, delete or object to
+         processing of any personal data we hold about you. Send us an email
+         and we will respond within 30 days.</p>
+
+      <h2>8. Security</h2>
+      <p>Diagnostic logs and feedback submissions are transmitted over HTTPS.
+         Locally stored data is held in the App's private sandbox provided by
+         the operating system. No method of transmission or storage is 100%
+         secure; we use industry-standard safeguards but cannot guarantee
+         absolute security.</p>
+
+      <h2>9. Changes to this Policy</h2>
+      <p>We may update this Privacy Policy from time to time. When we do, we
+         will update the "Last updated" date at the top of this page. Material
+         changes will also be announced in the App's release notes.</p>
+
+      <h2>10. Contact</h2>
+      <p>If you have any questions about this Privacy Policy or about how the
+         App handles your information, please contact us:</p>
+      <ul>
+        <li><strong>Developer:</strong> IZI Techs</li>
+        <li><strong>Email:</strong> <a href="mailto:support@izitechs.com">support@izitechs.com</a></li>
+        <li><strong>App package:</strong> <code>com.izitechs.hasana</code></li>
+      </ul>
+    </section>
+
+    <!-- ARABIC ============================================================= -->
+    <section id="lang-ar" class="lang" lang="ar" dir="rtl">
+      <p>
+        توضّح سياسة الخصوصية هذه كيف يتعامل تطبيق <strong>حسنة (Hasana)</strong>
+        ("التطبيق") مع المعلومات عند استخدامه. التطبيق منشور من قِبَل
+        <strong>IZI Techs</strong> ("نحن"). معرّف حزمة التطبيق على متجر جوجل
+        بلاي هو <code>com.izitechs.hasana</code>.
+      </p>
+
+      <div class="callout">
+        <strong>الخلاصة:</strong> صُمِّم تطبيق حسنة ليكون خاصًا. نحن لا نبيع
+        بياناتك، ولا نعرض إعلانات، ولا نطلب منك إنشاء حساب، ومعظم نشاطك (عدد
+        الأذكار، سجل الصلوات، تقدّم الورد اليومي) يبقى على جهازك. المعلومات
+        الوحيدة التي تغادر جهازك هي: (أ) تقارير أعطال اختيارية، (ب) ما تختار
+        إرساله عبر نموذج "تواصل معنا"، (ج) سجلات تقنية تساعدنا في إصلاح
+        الأعطال.
+      </div>
+
+      <h2>١. المعلومات التي يتعامل معها التطبيق</h2>
+      <p>يتعامل التطبيق مع الفئات التالية من المعلومات:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>الفئة</th>
+              <th>الاستخدام</th>
+              <th>هل تبقى على جهازك؟</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>الموقع التقريبي والدقيق</strong></td>
+              <td>لحساب مواقيت الصلاة والشروق والغروب بدقّة، وتحديد اتجاه
+                  القبلة. يُقرأ الموقع عند الطلب من نظام التشغيل، ولا نقوم
+                  بتتبّع مستمر في الخلفية.</td>
+              <td>نعم. تُعالج الإحداثيات محليًا، وقد تُرسَل في طلب واحد إلى
+                  خدمة عامة للتحويل العكسي لإظهار اسم مدينتك. لا نخزّن
+                  الإحداثيات على خوادمنا.</td>
+            </tr>
+            <tr>
+              <td><strong>الكاميرا</strong></td>
+              <td>تُستخدم فقط عند فتح مؤشّر القبلة بالواقع المعزز لرسم سهم
+                  القبلة فوق صورة الكاميرا الحيّة.</td>
+              <td>نعم. تُعرض صورة الكاميرا على الشاشة فقط، ولا يتم تسجيلها أو
+                  حفظها أو إرسالها.</td>
+            </tr>
+            <tr>
+              <td><strong>مستشعرات الجهاز</strong> (البوصلة، التسارع)</td>
+              <td>لتحديد الاتجاه الذي يشير إليه الهاتف لبوصلة القبلة.</td>
+              <td>نعم. لا تغادر قراءات المستشعرات الجهاز أبدًا.</td>
+            </tr>
+            <tr>
+              <td><strong>نشاط الأذكار والورد والتسبيح</strong></td>
+              <td>العدّاد اليومي، الأهداف، الجلسات المكتملة، السلاسل
+                  المتتالية، ومجموعات الأذكار اليومية التي اخترتها.</td>
+              <td>نعم. تُحفظ محليًا في قاعدة بيانات SQLite
+                  (<code>althekr</code>, <code>user_stats</code>) وفي
+                  <code>SharedPreferences</code>، ولا تُزامَن مع أيّ خادم.</td>
+            </tr>
+            <tr>
+              <td><strong>إعدادات التطبيق</strong></td>
+              <td>اللغة (عربي/إنجليزي)، السمة (فاتحة/داكنة)، تفضيلات
+                  الإشعارات، أوقات التذكير، الموقع المختار لحساب مواقيت
+                  الصلاة.</td>
+              <td>نعم. تُحفظ محليًا عبر <code>SharedPreferences</code>.</td>
+            </tr>
+            <tr>
+              <td><strong>تقارير الأعطال</strong></td>
+              <td>إذا تعطّل التطبيق، تُرسَل معلومات تقنية عن العطل (تتبّع
+                  المكدّس، طراز الجهاز، إصدار النظام، إصدار التطبيق) إلى
+                  <strong>Firebase Crashlytics</strong> (خدمة من جوجل) لإصلاح
+                  المشكلة.</td>
+              <td>لا — لكنها لا تحتوي على اسمك أو بريدك أو موقعك أو عداد
+                  الأذكار أو أيّ محتوى شخصي.</td>
+            </tr>
+            <tr>
+              <td><strong>سجلات تشخيصية</strong></td>
+              <td>أحداث تقنية مجهولة الهوية (مثل "تمت جدولة الإشعارات" أو
+                  "رُفض الإذن") تُرسَل إلى نقطة التسجيل الخاصة بنا
+                  <code>dashboard.izitechs.com</code> لمعالجة المشاكل
+                  المنتشرة.</td>
+              <td>لا — لكن السجلات مقتصرة على أحداث تقنية ولا تتضمّن محتوى
+                  شخصيًا أو إحداثيات الموقع أو سجل الأذكار.</td>
+            </tr>
+            <tr>
+              <td><strong>الملاحظات التي ترسلها</strong></td>
+              <td>عند استخدامك لنموذج "تواصل معنا" داخل التطبيق، تُرسَل
+                  الرسالة التي تكتبها (ووسيلة الاتصال الاختيارية) إلى فريقنا
+                  للرد.</td>
+              <td>لا — فقط ما تختار كتابته في النموذج، والإرسال اختياري
+                  بالكامل.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>٢. ما لا يفعله التطبيق</h2>
+      <ul>
+        <li>لا نعرض أيّ نوع من <strong>الإعلانات</strong>.</li>
+        <li>لا نستخدم حِزَم تحليلات إعلانية أو تسويقية من أطراف ثالثة.</li>
+        <li>لا نطلب منك إنشاء حساب أو تسجيل الدخول.</li>
+        <li>لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك ما لم
+            تُدرجها طوعًا في رسالة ملاحظات.</li>
+        <li>لا نصل إلى الميكروفون أو الرسائل القصيرة أو سجلّ المكالمات أو
+            الصور أو الملفّات المخزّنة.</li>
+        <li>لا نبيع أو نؤجّر أو نتاجر بأيّ معلومات لأطراف ثالثة.</li>
+        <li>لا نقوم بتوصيف المستخدمين أو بناء جماهير إعلانية.</li>
+      </ul>
+
+      <h2>٣. الأذونات التي يطلبها التطبيق</h2>
+      <p>تتطلّب أنظمة Android و iOS أذونات معيّنة وقت التشغيل للميزات أعلاه.
+         تفصيل استخدام كل إذن:</p>
+      <ul>
+        <li><strong>الموقع (دقيق وتقريبي)</strong> — لمواقيت الصلاة واتجاه القبلة.</li>
+        <li><strong>الكاميرا</strong> — لمؤشّر القبلة بالواقع المعزز فقط.</li>
+        <li><strong>الإشعارات</strong> — للتذكيرات المحلية بمواقيت الصلاة والأذكار والورد اليومي.</li>
+        <li><strong>المنبّهات الدقيقة (USE_EXACT_ALARM / SCHEDULE_EXACT_ALARM)</strong> — لإطلاق إشعارات الصلاة في اللحظة المحسوبة بدقّة.</li>
+        <li><strong>خدمة المقدّمة</strong> — للحفاظ على موثوقية منبّهات الصلاة أثناء سكون الهاتف.</li>
+        <li><strong>الظهور فوق التطبيقات الأخرى (SYSTEM_ALERT_WINDOW)</strong> — يُستخدم فقط لعرض فقاعة الأذكار العائمة الاختيارية، ويمكنك تعطيله متى شئت.</li>
+        <li><strong>اكتمال الإقلاع / منع السكون / الاهتزاز</strong> — لاستعادة منبّهات الصلاة بعد إعادة تشغيل الجهاز وإيصالها.</li>
+        <li><strong>تجاهل تحسينات البطارية (اختياري)</strong> — قد نطلب منك تعطيل تحسين البطارية للتطبيق حتى لا يقوم النظام بإيقاف إشعارات الصلاة. لك الحرية في الرفض.</li>
+      </ul>
+
+      <h2>٤. خدمات الأطراف الثالثة</h2>
+      <p>يستخدم التطبيق الخدمات التالية من أطراف ثالثة:</p>
+      <ul>
+        <li><strong>Google Firebase Crashlytics</strong> — يستقبل تقارير
+          الأعطال مجهولة الهوية. سياسة خصوصية جوجل:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+        <li><strong>OpenStreetMap Nominatim</strong> (تحويل عكسي للإحداثيات) —
+          عند الضغط على "استخدام الموقع الحالي" قد تُرسَل إحداثياتك إلى
+          خدمة جغرافية عامة لتحويلها إلى اسم مدينة. لا نخزّن الردّ على
+          خوادمنا.</li>
+        <li><strong>نقطة التسجيل والملاحظات الخاصة بـ IZI Techs</strong>
+          (<code>dashboard.izitechs.com</code>) — تستقبل السجلات التشخيصية
+          المجهولة وأيّ ملاحظات تختار إرسالها. نديرها نحن.</li>
+      </ul>
+
+      <h2>٥. الأطفال</h2>
+      <p>التطبيق مناسب للجميع، ولا يجمع عن قصد أيّ معلومات شخصية من الأطفال.
+         لا نستخدم التطبيق لبناء ملفّات إعلانية لأيّ مستخدم، بمن فيهم
+         الأطفال.</p>
+
+      <h2>٦. مدة الاحتفاظ بالبيانات</h2>
+      <ul>
+        <li><strong>على جهازك</strong> — تبقى عدّادات الأذكار والإعدادات
+            والبيانات المحلية الأخرى على جهازك حتى تمسح بيانات التطبيق أو
+            تحذفه.</li>
+        <li><strong>تقارير الأعطال</strong> — يحتفظ بها Firebase Crashlytics
+            وفقًا لسياسة جوجل (عادةً حتى ٩٠ يومًا للأعطال غير المرمّزة،
+            وفترات أطول للمقاييس المجمّعة).</li>
+        <li><strong>السجلات التشخيصية</strong> — تُحفظ حتى ٩٠ يومًا ثم
+            تُحذف.</li>
+        <li><strong>ملاحظاتك المرسَلة</strong> — تُحفظ حتى يُغلَق طلبك، ثم
+            تُحذف أو تُجهَّل خلال ١٢ شهرًا.</li>
+      </ul>
+
+      <h2>٧. حقوقك</h2>
+      <p>يمكنك في أيّ وقت:</p>
+      <ul>
+        <li>سحب أيّ إذن (الموقع، الكاميرا، الإشعارات، الظهور فوق التطبيقات) من
+            إعدادات نظام جهازك.</li>
+        <li>مسح كلّ البيانات المحلية بمسح تخزين التطبيق أو حذفه.</li>
+        <li>إيقاف إرسال تقارير الأعطال والسجلات التشخيصية من شاشة الإعدادات
+            داخل التطبيق (عند توفّر هذا المفتاح) أو بحذف التطبيق.</li>
+        <li>طلب حذف أيّ ملاحظات سبق أن أرسلتها بالتواصل معنا عبر البريد
+            أدناه.</li>
+      </ul>
+      <p>إذا كنت في منطقة قضائية تمنحك حقوقًا محدّدة بشأن بياناتك الشخصية
+         (مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي/المملكة
+         المتحدة GDPR أو CCPA في كاليفورنيا)، فلك بالإضافة إلى ما سبق حقّ
+         الوصول والتصحيح والحذف والاعتراض على معالجة أيّ بيانات شخصية لدينا.
+         راسلنا عبر البريد وسنردّ خلال ٣٠ يومًا.</p>
+
+      <h2>٨. الأمان</h2>
+      <p>تُرسَل السجلات التشخيصية والملاحظات عبر HTTPS، وتُحفظ البيانات
+         المحلية في الحاوية الخاصة بالتطبيق التي يوفّرها نظام التشغيل.
+         لا توجد وسيلة نقل أو تخزين آمنة بنسبة ١٠٠٪، ونستخدم وسائل حماية
+         قياسية في الصناعة، لكنّنا لا نستطيع ضمان الأمان المطلق.</p>
+
+      <h2>٩. التغييرات على هذه السياسة</h2>
+      <p>قد نُحدّث هذه السياسة من حين لآخر، وعندها سنُحدّث تاريخ "آخر تحديث"
+         أعلى الصفحة. ستُعلَن التغييرات الجوهرية أيضًا في ملاحظات الإصدار
+         داخل التطبيق.</p>
+
+      <h2>١٠. التواصل</h2>
+      <p>لأيّ استفسار حول سياسة الخصوصية هذه أو حول طريقة تعامل التطبيق مع
+         معلوماتك، يُرجى التواصل معنا:</p>
+      <ul>
+        <li><strong>المطوّر:</strong> IZI Techs</li>
+        <li><strong>البريد الإلكتروني:</strong> <a href="mailto:support@izitechs.com">support@izitechs.com</a></li>
+        <li><strong>حزمة التطبيق:</strong> <code>com.izitechs.hasana</code></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 IZI Techs · Hasana (حسنة)
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      const enSection = document.getElementById('lang-en');
+      const arSection = document.getElementById('lang-ar');
+      const enTitle = document.getElementById('title-en');
+      const arTitle = document.getElementById('title-ar');
+      const enMeta = document.getElementById('meta-en');
+      const arMeta = document.getElementById('meta-ar');
+      const btnEn = document.getElementById('btn-en');
+      const btnAr = document.getElementById('btn-ar');
+      const isAr = lang === 'ar';
+
+      enSection.classList.toggle('active', !isAr);
+      arSection.classList.toggle('active', isAr);
+      enTitle.style.display = isAr ? 'none' : '';
+      arTitle.style.display = isAr ? '' : 'none';
+      enMeta.style.display = isAr ? 'none' : '';
+      arMeta.style.display = isAr ? '' : 'none';
+      btnEn.classList.toggle('active', !isAr);
+      btnAr.classList.toggle('active', isAr);
+      btnEn.setAttribute('aria-selected', String(!isAr));
+      btnAr.setAttribute('aria-selected', String(isAr));
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+    }
+
+    // Auto-pick language from browser if Arabic
+    if ((navigator.language || '').toLowerCase().startsWith('ar')) {
+      setLang('ar');
+    }
+  </script>
+</body>
+</html>
